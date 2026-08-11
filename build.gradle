@@ -11,11 +11,11 @@ plugins {
 }
 
 group = "io.github.tetratheta"
-version = "1.0.0"
+version = "1.0.0-26.2"
 
-def verMC = "26.1.2" // Minecraft (Modrinth, Hangar)
-def verAPI = "26.1.2" // API (dependencies & plugin.yml)
-def verPaper = "26.1.2.build.+" // Paper (Paper)
+def verMC = "26.2" // Minecraft (Modrinth, Hangar)
+def verAPI = "26.2" // API (dependencies & plugin.yml)
+def verPaper = "26.2.build.+" // Paper (Paper)
 def releaseChannel = "release" // Release Channel (Modrinth & Hangar)
 
 repositories {
@@ -29,10 +29,10 @@ dependencies {
   //noinspection VulnerableLibrariesLocal
   compileOnly("io.papermc.paper:paper-api:$verPaper")
   implementation("io.github.tetratheta:mol:0.0.1")
-  compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.17") {
+  compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.18") {
     exclude group: "org.apache.logging.log4j", module: "log4j-bom"
   }
-  compileOnly("com.sk89q.worldedit:worldedit-bukkit:7.4.3") {
+  compileOnly("com.sk89q.worldedit:worldedit-bukkit:7.4.5") {
     exclude group: "org.apache.logging.log4j", module: "log4j-bom"
   }
 }
