@@ -9,8 +9,6 @@
 ![Game Version](https://img.shields.io/modrinth/game-versions/farmmanager?style=for-the-badge&label=Minecraft%20Version)<br>
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/farmmanager?style=for-the-badge&label=Modrinth%20Downloads)](https://modrinth.com/plugin/farmmanager)
 
-[![Discord](https://img.shields.io/discord/1514516278226845726?style=for-the-badge)](https://discord.gg/eS8tCEkecp)
-
 ## Introduction
 
 FarmManager helps server owners turn selected WorldGuard regions into managed farm areas on Paper servers with WorldEdit and WorldGuard installed. Inside watched regions, immature crops can be protected from accidental breaking, while mature crops can be harvested, delivered to the player, and replanted automatically.
